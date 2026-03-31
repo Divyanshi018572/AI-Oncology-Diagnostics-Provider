@@ -1,0 +1,24 @@
+=== Logistic Regression Summary ===
+Objective: Binary Classification (Cancer Cells)
+Class 1: Malignant, Class 0: Benign
+
+Parameters:
+ - C: 1.0
+ - class_weight: balanced
+ - dual: False
+ - fit_intercept: True
+ - intercept_scaling: 1
+ - l1_ratio: None
+ - max_iter: 1000
+ - multi_class: deprecated
+ - n_jobs: None
+ - penalty: l2
+ - random_state: 42
+ - solver: lbfgs
+ - tol: 0.0001
+ - verbose: 0
+ - warm_start: False
+
+Final Test Accuracy: 0.9825
+Final Test Malignant Recall: 0.9762
+AUC Score: 0.9993

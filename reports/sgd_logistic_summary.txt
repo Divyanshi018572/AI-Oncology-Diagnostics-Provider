@@ -1,0 +1,30 @@
+=== SGD (Logistic) Summary ===
+Objective: Binary Classification (Cancer Cells)
+Class 1: Malignant, Class 0: Benign
+
+Parameters:
+ - alpha: 0.0001
+ - average: False
+ - class_weight: balanced
+ - early_stopping: False
+ - epsilon: 0.1
+ - eta0: 0.0
+ - fit_intercept: True
+ - l1_ratio: 0.15
+ - learning_rate: optimal
+ - loss: log_loss
+ - max_iter: 1000
+ - n_iter_no_change: 5
+ - n_jobs: None
+ - penalty: l2
+ - power_t: 0.5
+ - random_state: 42
+ - shuffle: True
+ - tol: 0.001
+ - validation_fraction: 0.1
+ - verbose: 0
+ - warm_start: False
+
+Final Test Accuracy: 0.9561
+Final Test Malignant Recall: 1.0000
+AUC Score: 0.9960

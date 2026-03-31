@@ -1,0 +1,23 @@
+# Standard Python & Machine Learning ignores
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.streamlit/
+.env
+.venv
+env/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Data and Artifacts (We keep reports/figures but ignore large raw data if needed)
+# However, for this medical project, data is small and models are required for deployment.
+# We will keep models/ and reports/ for the dashboard to work.
+# If raw data is huge, we'd add data/ here.
+# For now, we only ignore temporary files.
+
+.DS_Store
+*.log
+tmp/

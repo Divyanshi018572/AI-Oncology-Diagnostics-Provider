@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+streamlit
+xgboost
+matplotlib
+seaborn
+pickle5;python_version<"3.8"
